@@ -46,9 +46,9 @@ Output: [8,9,9,9,0,0,0,1]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 3 ms (beats 42.86%)  
-**Memory:** 77.1 MB (beats 32.18%)  
-**Submitted:** 2026-11-26T15:23:34.727Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 77.1 MB (beats 61.58%)  
+**Submitted:** 2026-11-26T15:25:44.562Z  
 
 ```cpp
 /**
